@@ -14,13 +14,13 @@ x install OpenBB
 
 ## Code insight
 
-Total: **1,674,747** lines of code across **3635** files in the top 5 languages.
+Total: **1,682,010** lines of code across **3647** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 738,402 | 8,656 | 120,920 | 2965 |
-| Json | 528,433 | 0 | 5 | 169 |
-| Yaml | 356,223 | 0 | 2 | 361 |
+| Python | 741,336 | 8,675 | 121,694 | 2978 |
+| Json | 528,424 | 0 | 5 | 169 |
+| Yaml | 360,560 | 0 | 2 | 360 |
 | Html | 15,824 | 99 | 9,848 | 102 |
 | Tsx | 14,884 | 737 | 1,455 | 38 |
 
@@ -33,27 +33,27 @@ Total: **1,674,747** lines of code across **3635** files in the top 5 languages.
 ## Release
 
 - **Latest**: `ODP` (2026-09-30)
-- **Last commit**: 2026-11-18
+- **Last commit**: 2026-11-29
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 75,811 · **Forks**: 7,911 · **Open issues**: 2,342 · **Contributors**: 279
+- **Stars**: 75,843 · **Forks**: 7,916 · **Open issues**: 2,342 · **Contributors**: 282
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 4408 · **Open PRs**: 81 · **Closed issues**: 2288 · **Open issues**: 54 · **Commits**: 6889
+- **Releases**: 58 · **Merged PRs**: 4432 · **Open PRs**: 61 · **Closed issues**: 2288 · **Open issues**: 54 · **Commits**: 6912
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-30 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-01 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-03 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-08 | 17 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-08-31 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-02 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-04 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-09 | 17 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for OpenBB lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:38:34Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:16:00Z._

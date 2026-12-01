@@ -14,12 +14,12 @@ x install OpenBB
 
 ## Code insight
 
-Total: **1,682,010** lines of code across **3647** files in the top 5 languages.
+Total: **1,682,029** lines of code across **3647** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 741,336 | 8,675 | 121,694 | 2978 |
-| Json | 528,424 | 0 | 5 | 169 |
+| Python | 741,356 | 8,675 | 121,701 | 2978 |
+| Json | 528,423 | 0 | 5 | 169 |
 | Yaml | 360,560 | 0 | 2 | 360 |
 | Html | 15,824 | 99 | 9,848 | 102 |
 | Tsx | 14,884 | 737 | 1,455 | 38 |
@@ -38,22 +38,22 @@ Total: **1,682,010** lines of code across **3647** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 75,843 · **Forks**: 7,916 · **Open issues**: 2,342 · **Contributors**: 282
+- **Stars**: 75,974 · **Forks**: 7,941 · **Open issues**: 2,342 · **Contributors**: 283
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 4432 · **Open PRs**: 61 · **Closed issues**: 2288 · **Open issues**: 54 · **Commits**: 6912
+- **Releases**: 58 · **Merged PRs**: 4437 · **Open PRs**: 63 · **Closed issues**: 2288 · **Open issues**: 54 · **Commits**: 6917
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-02 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-04 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-09 | 17 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-11 | 17 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for OpenBB lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:16:00Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:32:21Z._

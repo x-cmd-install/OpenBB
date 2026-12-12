@@ -38,22 +38,22 @@ Total: **1,682,029** lines of code across **3647** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 76,272 · **Forks**: 7,991 · **Open issues**: 2,347 · **Contributors**: 283
+- **Stars**: 76,300 · **Forks**: 7,998 · **Open issues**: 2,348 · **Contributors**: 283
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 4437 · **Open PRs**: 64 · **Closed issues**: 2288 · **Open issues**: 59 · **Commits**: 6917
+- **Releases**: 58 · **Merged PRs**: 4437 · **Open PRs**: 68 · **Closed issues**: 2288 · **Open issues**: 60 · **Commits**: 6917
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-16 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-21 | 17 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-17 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-22 | 17 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for OpenBB lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T17:35:34Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:00:04Z._
